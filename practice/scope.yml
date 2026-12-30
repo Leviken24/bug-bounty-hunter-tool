@@ -1,0 +1,17 @@
+# Practice scope file. The real one is pasted from a program's policy page.
+# This authorizes only the local practice target.
+program: "Local practice target"
+
+in_scope:
+  - "127.0.0.1"
+  - "localhost"
+
+out_of_scope:
+  - "*.google.com"   # example of something that must always be refused
+
+# Program rules the tool must honor on every request.
+rate_limit_rpm: 120
+required_header:
+  X-Bug-Bounty: "practice-handle"
+
+notes: "For local authorized testing of the hunter tool only."

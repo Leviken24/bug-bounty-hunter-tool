@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Tool output — reports and evidence can contain target data; don't commit
+report.md
+*.evidence.json
+evidence.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
